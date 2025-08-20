@@ -5,7 +5,7 @@ public class CalculadoraIMC {
         Scanner scanner = new Scanner(System.in);
 
         // Entrada de dados
-        System.out.print("Digite sua altura (em metros, ex: 1.75): ");
+        System.out.print("Digite sua altura em metros, ex: 1.75): ");
         double altura = scanner.nextDouble();
 
         System.out.print("Digite seu peso (em kg): ");
